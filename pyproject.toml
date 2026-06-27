@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shiftweight"
+version = "0.1.0"
+description = "Covariate-shift correction by adversarial validation — weight each training row by how much it looks like the TARGET (test) set, learned from features only, and validated on a held-out split against a magnitude-matched null so a reported gain is real, not memorized. numpy-only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["machine-learning", "covariate-shift", "importance-weighting", "adversarial-validation", "domain-adaptation", "kaggle"]
+dependencies = ["numpy>=1.21"]
+
+[project.scripts]
+shiftweight = "shiftweight.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["shiftweight"]
