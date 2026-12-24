@@ -1,0 +1,13 @@
+{"from": "github:Amarel-Taylor-Scott/shiftweight/README.md#cli", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/README.md#honesty-is-the-whole-point", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/README.md#the-idea", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/shiftweight", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/shiftweight/__init__.py", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/shiftweight/cli.py", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/shiftweight/core.py", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/shiftweight/curves.py", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/shiftweight/propensity.py", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/shiftweight/synth.py", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/shiftweight/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/shiftweight/validate.py", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/shiftweight/tests", "to": "github:Amarel-Taylor-Scott/shiftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

@@ -1,0 +1,29 @@
+# shiftweight
+
+> Covariate-shift correction by adversarial-validation / propensity weighting toward the target distribution. Honest: helps under misspecification+shift, ties null when well-specified; never uses target y. Held-out + null validated. numpy-only. Covariate-shift correction by adversarial validation.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [The idea](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/README.md#the-idea): This is Kaggle's "adversarial validation" turned into sample weights. Stack your train and test rows, label them 0/1, and fit a classifier on the features only.
+- [Honesty is the whole point](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/README.md#honesty-is-the-whole-point): Importance-weighting toward the target is not free lunch:
+- [CLI](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/README.md#cli): With --test, it reports the adversarial AUC (is there even a shift?), the importance weights, and the most test-like training rows, plus an internal held-out null check on your
+
+## Parts
+
+- [shiftweight/__init__.py](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/shiftweight/__init__.py): shiftweight, covariate-shift correction by ADVERSARIAL VALIDATION. File shiftweight/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/shiftweight/cli.py): shiftweight CLI, a transparent demo and fit-your-own-CSV. File shiftweight/cli.py.
+- [core.py](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/shiftweight/core.py): Numeric core: pearson plus a sample-weighted ridge solved via the Gram trick, so every refit (and every null permutation) stays cheap. File shiftweight/core.py.
+- [curves.py](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/shiftweight/curves.py): Propensity -> sample-weight curves (the selection menu). File shiftweight/curves.py.
+- [propensity.py](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/shiftweight/propensity.py): Adversarial validation: a numpy logistic regression that learns to tell the TARGET (held-out / test) rows from the TRAINING rows using features only, never y, plus the propensity
+- [synth.py](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/shiftweight/synth.py): Synthetic datasets that isolate when propensity weighting genuinely helps, and when honesty demands it must NOT. File shiftweight/synth.py.
+- [ung_nodes.py](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/shiftweight/ung_nodes.py): UNG node adapters for shiftweight, adversarial-validation covariate-shift weights. File shiftweight/ung_nodes.py.
+- [validate.py](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/shiftweight/validate.py): Held-out + null validation for propensity / adversarial-validation weighting. File shiftweight/validate.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/shiftweight/blob/main/graph/connections.jsonl): what belongs to what
